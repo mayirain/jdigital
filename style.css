@@ -1,0 +1,55 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+  color: white;
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px 50px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#jam {
+  font-size: 5rem;
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace; /* Font tetap agar tidak goyang */
+  letter-spacing: 5px;
+  margin-bottom: 10px;
+  color: #00d2ff;
+  text-shadow: 0 0 20px rgba(0, 210, 255, 0.5);
+}
+
+#tanggal {
+  font-size: 1.2rem;
+  color: #bdc3c7;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Animasi kedip untuk titik dua (:) */
+.kedip {
+  animation: blink 1s infinite;
+  opacity: 1;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
